@@ -28,6 +28,16 @@ export default function Home() {
           <Link className="textLink" href="/about">Meet the founder →</Link>
         </div>
       </section>
+      <section className="panel" aria-labelledby="latest-lecture-title" style={{marginBottom:'34px',padding:'24px',borderLeft:'5px solid #c7932d',background:'#fff7e7'}}>
+        <p className="kicker">News &amp; Events • November 29, 2026</p>
+        <h2 className="sectionTitle" id="latest-lecture-title">New IvyPandit lecture</h2>
+        <p>Watch the latest lecture shared on IvyPandit.</p>
+        <iframe title="IvyPandit lecture" src="https://www.youtube-nocookie.com/embed/Xwg5MNnqGTs" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{width:'100%',maxWidth:'720px',aspectRatio:'16 / 9',border:0,display:'block',borderRadius:'10px'}} />
+        <div className="buttons" style={{justifyContent:'flex-start',marginTop:'16px',flexWrap:'wrap'}}>
+          <a className="btn primary" href="https://www.youtube.com/watch?v=Xwg5MNnqGTs" target="_blank" rel="noopener noreferrer">Watch on YouTube ▷</a>
+          <Link className="btn secondary" href="/news">More news &amp; events →</Link>
+        </div>
+      </section>
       <section className={styles.lessonSection} aria-labelledby="lessons-title">
         <div className={styles.lessonHeading}>
           <div><p className="kicker">Watch · Read · Reflect</p><h2 className="sectionTitle" id="lessons-title">Begin with a lesson</h2></div>
