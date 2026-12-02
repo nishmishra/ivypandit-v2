@@ -29,12 +29,12 @@ export default function Home() {
         </div>
       </section>
       <section className="panel" aria-labelledby="latest-lecture-title" style={{marginBottom:'34px',padding:'24px',borderLeft:'5px solid #c7932d',background:'#fff7e7'}}>
-        <p className="kicker">News &amp; Events • November 29, 2026</p>
+        <p className="kicker">News &amp; Events • December 2, 2026</p>
         <h2 className="sectionTitle" id="latest-lecture-title">New IvyPandit lecture</h2>
         <p>Watch the latest lecture shared on IvyPandit.</p>
-        <iframe title="IvyPandit lecture" src="https://www.youtube-nocookie.com/embed/Xwg5MNnqGTs" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{width:'100%',maxWidth:'720px',aspectRatio:'16 / 9',border:0,display:'block',borderRadius:'10px'}} />
+        <iframe title="IvyPandit lecture" src="https://www.youtube-nocookie.com/embed/k0_jZV9uL-Q" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{width:'100%',maxWidth:'720px',aspectRatio:'16 / 9',border:0,display:'block',borderRadius:'10px'}} />
         <div className="buttons" style={{justifyContent:'flex-start',marginTop:'16px',flexWrap:'wrap'}}>
-          <a className="btn primary" href="https://www.youtube.com/watch?v=Xwg5MNnqGTs" target="_blank" rel="noopener noreferrer">Watch on YouTube ▷</a>
+          <a className="btn primary" href="https://www.youtube.com/watch?v=k0_jZV9uL-Q" target="_blank" rel="noopener noreferrer">Watch on YouTube ▷</a>
           <Link className="btn secondary" href="/news">More news &amp; events →</Link>
         </div>
       </section>
