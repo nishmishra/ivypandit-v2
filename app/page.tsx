@@ -38,6 +38,7 @@ export default function Home() {
           <Link className="btn secondary" href="/news">More news &amp; events →</Link>
         </div>
       </section>
+      <section className="panel" style={{marginBottom:28,padding:24}}><p className="kicker">New lecture series • December 7, 2026 • Science &amp; Research</p><h2 className="sectionTitle" lang="sa">तन्त्रिकाविज्ञानम् — संस्कृत-हिन्दी-व्याख्यानमाला</h2><h3>Neurology in Sanskrit &amp; Hindi</h3><p>Explore modern clinical neurology in Sanskrit and Hindi. Begin with the introductory lecture.</p><a className="btn primary" href="/neurology-in-sanskrit">Explore the lecture series →</a> <a className="textLink" href="https://www.youtube.com/watch?v=o3bmPIIzE8c" target="_blank" rel="noopener noreferrer">Watch lecture 1 ▷</a></section>
       <section className={styles.lessonSection} aria-labelledby="lessons-title">
         <div className={styles.lessonHeading}>
           <div><p className="kicker">Watch · Read · Reflect</p><h2 className="sectionTitle" id="lessons-title">Begin with a lesson</h2></div>
