@@ -1,6 +1,6 @@
 export default function Articles(){return <>
   <section className="pageHero"><div className="eyebrow">Definitive guides • Scholarly essays • Evidence-aware inquiry</div><h1>Articles</h1><p>Canonical, source-conscious articles connecting Indian Knowledge Systems, neuroscience, learning, culture, health, and public scholarship.</p></section>
-  <main className="content">
+  <main className="content"><section className="panel upgradePanel"><h2>Browse by theme</h2><div className="buttons"><a className="btn secondary" href="/explore?q=Language">Language &amp; neuroplasticity</a><a className="btn secondary" href="/explore?q=Attention">Attention &amp; memory</a><a className="btn secondary" href="/explore?q=Brain">Brain health</a><a className="btn secondary" href="/explore?q=Śāstra">Śāstra &amp; research method</a><a className="btn secondary" href="/newsletter">Newsletter</a></div><p>For related videos and readings, use the <a href="/explore">Knowledge Navigator</a>.</p></section>
     <section className="panel" aria-label="Yogvani publication supplement" style={{marginBottom:'34px',padding:'28px',borderLeft:'5px solid #7f6a3a'}}>
       <p className="kicker">The IvyPandit Letter • Publication supplement • November 2026</p>
       <h2 className="sectionTitle">From Śāstra to the Laboratory</h2>

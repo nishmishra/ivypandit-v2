@@ -1,3 +1,4 @@
+import InquiryForm from '../../components/InquiryForm';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { featuredLectures, lectureFamilies } from './catalog';
@@ -65,5 +66,5 @@ export default function Speaking() { return <>
     <section className="missionBox"><p className="kicker" style={{color:'#ffd36b'}}>Invite a lecture</p><h2>Bring an IvyPandit conversation to your community or institution.</h2><p>Invitations are welcome from temples, universities, medical schools, hospitals, Hindu organizations, Sanskrit institutions, schools, conferences, cultural organizations, podcasts, and community groups. A custom talk can also be developed around a theme not yet listed.</p><div className="buttons"><a className="btn secondary" href="mailto:nishant.mishra@ivypandit.com?subject=IvyPandit%20Lecture%20Invitation&body=Organization%3A%0ALocation%3A%0AProposed%20topic%3A%0APreferred%20language%3A%20English%20%2F%20Hindi%20%2F%20Sanskrit%20%2F%20Bilingual%0APreferred%20date%3A%0AExpected%20audience%3A%0AApproximate%20attendance%3A%0AIn-person%20or%20online%3A%0APreferred%20lecture%20length%3A%0A">Invite Dr. Mishra to Speak</a><Link className="btn secondary" href="/speaking/speaker-sheet">Speaker Sheet</Link></div><p><b>nishant.mishra@ivypandit.com</b><br/>Academic, educational, community, medical, and invited programs are welcome. Honorarium and travel arrangements may be discussed depending on the organization, location, and format.</p></section>
 
     <section className="panel" style={{marginTop:'28px'}}><h2>About the Speaker</h2><p><b>Nishant K. Mishra, MD, PhD</b> is a neurologist, physician-scientist, educator, and public scholar whose work spans stroke, neuroimaging, brain health, clinical neuroscience, human neuroplasticity, Sanskrit, and Indian Knowledge Systems.</p><p><a className="textLink" href="https://www.linkedin.com/in/ivypandit/" target="_blank" rel="noopener noreferrer">LinkedIn →</a><br/><a className="textLink" href="https://x.com/IvyPandit" target="_blank" rel="noopener noreferrer">X / Twitter →</a><br/><a className="textLink" href="https://www.youtube.com/@IvyPandit" target="_blank" rel="noopener noreferrer">YouTube @IvyPandit →</a></p></section>
-  </main>
+  <InquiryForm kind="Speaking"/></main>
 </>; }
