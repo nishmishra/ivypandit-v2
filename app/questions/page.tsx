@@ -75,7 +75,7 @@ export default function Questions(){
       <p>Short scholarly invitations for Sanskritists, scientists, physicians, philosophers, practitioners, and institutions interested in developing rigorous interdisciplinary work in India and internationally.</p>
       <div className="buttons"><Link className="btn primary" href="/collaborate">Discuss a project</Link><Link className="btn secondary" href="/hi">हिन्दी</Link><Link className="btn secondary" href="/sa">संस्कृतम्</Link></div>
     </section>
-    <main className="content">
+    <main className="content"><section className="panel upgradePanel"><h2>Research questions by programme</h2><p>Find questions about Avadhāna, language, contemplative practice, the Sanskrit Biomedical Knowledge Base and clinical neuroscience. Proposed studies are not completed results.</p><a className="btn primary" href="/programmes">Browse the five programmes →</a></section>
       <section className="manifesto compactManifesto">
         <p className="kicker">Why publish questions?</p>
         <h2 className="sectionTitle">The purpose is to find the right collaborators, not to announce unfinished conclusions.</h2>

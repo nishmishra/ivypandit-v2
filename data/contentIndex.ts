@@ -1,4 +1,6 @@
 import { introductions, deviLessons } from './learning';
+import {lectures} from './neurology';
+import {programmes} from './programmes';
 export type ContentItem = {
   id: string;
   title: string;
@@ -13,6 +15,10 @@ export type ContentItem = {
 };
 
 export const contentItems: ContentItem[] = [
+ ...lectures.map((x):ContentItem=>({id:'IP-NEURO-'+x.number,title:x.title+' | '+x.sa+' | '+x.hi,summary:x.summary,href:'/neurology-in-sanskrit/'+x.slug,type:'Lecture Guide',track:'Scientific Research',topics:['Neurology','Medicine','Sanskrit','Hindi','Stroke','TIA','मस्तिष्काघात','स्ट्रोक'],language:'Multilingual',level:'General'})),
+ ...programmes.map((x):ContentItem=>({id:'IP-PROGRAMME-'+x.slug,title:x.title,summary:x.summary+' — '+x.status,href:'/programmes/'+x.slug,type:'Research Programme',track:x.slug==='clinical'?'Scientific Research':'Interdisciplinary Inquiry',topics:['Research','Neuroscience',x.title],language:'English',level:'Scholarly'})),
+ {id:'IP-ACADEMY',title:'IvyPandit Academy',summary:'Study pathways in Sanskrit grammar, poetics, philosophy, literature and primary texts.',href:'/academy',type:'Study Hub',track:'Tradition / Śāstra',topics:['Sanskrit','Grammar','Dhvanyāloka','Kāvyaprakāśa','Sāṅkhya','Nyāya'],language:'Multilingual',level:'Start Here'},
+ {id:'IP-GLOSSARY',title:'Sanskrit–Hindi–English medical glossary',summary:'Provisional medical terminology for education.',href:'/neurology-in-sanskrit/glossary',type:'Glossary',track:'Scientific Research',topics:['Medicine','Neurology','Sanskrit','Hindi'],language:'Multilingual',level:'General'},
   {id:'IP-NEWS-002',title:'The IvyPandit Letter — November 2026',summary:'Issue 2: flexible study across Śāstra, Sanskrit, Indian Knowledge Systems, neuroscience, selected science-focused videos, and papers for further reading.',href:'/articles/ivypandit-letter-november-2026',type:'Newsletter',track:'Public Scholarship',topics:['IvyPandit','Newsletter','Neuroscience','YouTube','Sanskrit','Śāstra','Research Methods','Evidence'],language:'English',level:'General'},
   {id:'IP-DEVI-HUB',title:'Devī Bhāgavata: Sequential Study',summary:'Full Hindi readings, shorter discussions, study notes and Sanskrit vocabulary, beginning with Māhātmya and First Skandha chapters 1–5.',href:'/devi-bhagavata',type:'Study Hub',track:'Tradition / Śāstra',topics:['Devī Bhāgavata','देवीभागवत','Purāṇa','Śakti','Hayagrīva'],language:'Multilingual',level:'Start Here'},
   ...deviLessons.map((l,i):ContentItem=>({id:`IP-DEVI-LESSON-${i+1}`,title:l.title+' | '+l.hindi,summary:l.summary,href:`/devi-bhagavata/${l.slug}`,type:'Lesson',track:'Tradition / Śāstra',topics:['Devī Bhāgavata','देवीभागवत','Purāṇa','Śakti'],language:'Multilingual',level:'General'})),

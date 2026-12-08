@@ -37,7 +37,7 @@ export default function ShastraStudyPage() {
     <main className="pageShell">
       <section className="pageHero compact">
         <p className="eyebrow">Religious Study • Śāstra & Sanskrit</p>
-        <h1>Śāstra, Dharma & Devotion</h1>
+        <h1>Śāstra, Dharma & Devotion</h1><p><Link className="btn secondary" href="/academy">Sanskrit &amp; Śāstra Learning Centre →</Link></p>
         <p>Study Hindu scriptures, traditional commentary, philosophy, devotion and religious practice, with attention to language, context and the tradition’s own understanding.</p>
       </section>
 

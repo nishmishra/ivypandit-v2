@@ -8,37 +8,20 @@ export default function Home() {
     <section className={`hero ${styles.compactHero}`}>
       <div className="heroInner">
         <div className="eyebrow">Sanskrit • Indian Knowledge Systems • Neuroscience</div>
-        <h1>Explore Sanskrit, Indian Wisdom<br className={styles.desktopBreak} /> &amp; the Science of Mind</h1>
-        <p>Read foundational texts, follow guided lectures, and explore questions about language, attention, and the mind.</p>
+        <h1>Ancient Wisdom. Modern Science.<br className={styles.desktopBreak} /> Knowledge Without Boundaries.</h1>
+        <p>An independent educational and scholarly platform connecting Sanskrit, Indian Knowledge Systems, neuroscience and medicine.</p>
         <div className="buttons">
           <Link className="btn primary" href="/start-here">Start Learning →</Link>
-          <Link className="btn secondary" href="/learn/introducing-ivypandit">Watch an Introduction ▷</Link>
+          <Link className="btn secondary" href="/programmes">Explore Research →</Link>
         </div>
         <p className={styles.heroNote}>Respect tradition. Encourage curiosity. Demand rigor.</p>
       </div>
     </section>
     <div className={styles.bannerImage} role="img" aria-label="University architecture, Nishant Mishra on the Ganga, and the ghats of Varanasi" />
-    <main className="main">
-      <section className={styles.founderIntro} aria-labelledby="founder-intro-title">
-        <img src="/images/dr-nishant-mishra.jpeg" width="96" height="96" alt="Nishant K. Mishra" />
-        <div>
-          <p className="kicker">Your guide to IvyPandit</p>
-          <h2 id="founder-intro-title">Nishant K. Mishra, MD, PhD</h2>
-          <p>A neurologist, physician-scientist, and student of Sanskrit. Join me in studying classical texts, exploring neuroscience, and asking thoughtful questions across disciplines.</p>
-          <Link className="textLink" href="/about">Meet the founder →</Link>
-        </div>
-      </section>
-      <section className="panel" aria-labelledby="latest-lecture-title" style={{marginBottom:'34px',padding:'24px',borderLeft:'5px solid #c7932d',background:'#fff7e7'}}>
-        <p className="kicker">News &amp; Events • December 2, 2026</p>
-        <h2 className="sectionTitle" id="latest-lecture-title">New IvyPandit lecture</h2>
-        <p>Watch the latest lecture shared on IvyPandit.</p>
-        <iframe title="IvyPandit lecture" src="https://www.youtube-nocookie.com/embed/k0_jZV9uL-Q" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{width:'100%',maxWidth:'720px',aspectRatio:'16 / 9',border:0,display:'block',borderRadius:'10px'}} />
-        <div className="buttons" style={{justifyContent:'flex-start',marginTop:'16px',flexWrap:'wrap'}}>
-          <a className="btn primary" href="https://www.youtube.com/watch?v=k0_jZV9uL-Q" target="_blank" rel="noopener noreferrer">Watch on YouTube ▷</a>
-          <Link className="btn secondary" href="/news">More news &amp; events →</Link>
-        </div>
-      </section>
-      <section className="panel" style={{marginBottom:28,padding:24}}><p className="kicker">New lecture series • December 7, 2026 • Science &amp; Research</p><h2 className="sectionTitle" lang="sa">तन्त्रिकाविज्ञानम् — संस्कृत-हिन्दी-व्याख्यानमाला</h2><h3>Neurology in Sanskrit &amp; Hindi</h3><p>Explore modern clinical neurology in Sanskrit and Hindi. Begin with the introductory lecture.</p><a className="btn primary" href="/neurology-in-sanskrit">Explore the lecture series →</a> <a className="textLink" href="https://www.youtube.com/watch?v=o3bmPIIzE8c" target="_blank" rel="noopener noreferrer">Watch lecture 1 ▷</a></section>
+    <main className="main"><section aria-labelledby="pathways-title"><p className="kicker">Choose your learning pathway</p><h2 className="sectionTitle" id="pathways-title">Learn, investigate and connect</h2><div className="gatewayGrid">{[['Sanskrit & Śāstra','Texts, philosophy, grammar and literature.','/academy'],['Neurology & Medicine','Modern medicine through Sanskrit, Hindi and English.','/neurology-in-sanskrit'],['Research & IKS','Scientific evidence, traditional sources and testable questions.','/programmes'],['Digital Learning Library','Find lectures, articles and study guides.','/explore']].map(([title,summary,href])=><Link className="gatewayCard" href={href} key={href}><h3>{title}</h3><p>{summary}</p><strong>Explore →</strong></Link>)}</div></section><section className="panel upgradePanel"><h2>तन्त्रिकाविज्ञानम् — Neurology in Sanskrit &amp; Hindi</h2><p>Learn about stroke, its causes, emergency treatments and transient ischemic attacks. Two lectures are available; further modules are planned.</p><Link className="btn primary" href="/neurology-in-sanskrit/stroke-introduction">Watch lecture 2 →</Link></section>
+      
+      <section className="panel upgradePanel"><p className="kicker">Latest scholarship and lectures</p><h2 className="sectionTitle">What's new</h2><ul><li><Link href="/neurology-in-sanskrit/stroke-introduction">Stroke: causes, acute treatment and TIA</Link> — December 8, 2026</li><li><Link href="/research/consciousness/avadhana">Avadhāna: attention, memory and expertise</Link></li><li><Link href="/articles/ivypandit-letter-november-2026">The IvyPandit Letter — November 2026</Link></li></ul><Link className="textLink" href="/news">All news and events →</Link></section>
+      
       <section className={styles.lessonSection} aria-labelledby="lessons-title">
         <div className={styles.lessonHeading}>
           <div><p className="kicker">Watch · Read · Reflect</p><h2 className="sectionTitle" id="lessons-title">Begin with a lesson</h2></div>
@@ -94,8 +77,8 @@ export default function Home() {
           <Link className="btn secondary" href="/speaking">Invite a lecture →</Link>
           <Link className="btn secondary" href="/collaborate">Collaborate →</Link>
         </div>
-        <p><Link className="textLink" href="/articles/ivypandit-letter-october-2026">Read the October IvyPandit Letter →</Link></p>
+        <p><Link className="textLink" href="/articles/ivypandit-letter-november-2026">Read the November IvyPandit Letter →</Link></p>
       </section>
-    </main>
+    <section className="panel upgradePanel"><h2>Join the IvyPandit community</h2><p>Receive new lectures, selected scientific reading and study resources through The IvyPandit Letter.</p><Link className="btn primary" href="/newsletter">Subscribe or browse the archive →</Link></section></main>
   </>;
 }

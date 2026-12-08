@@ -12,7 +12,7 @@ export default function Hindi(){
         <div className="buttons"><Link className="btn primary" href="/hi/prashna">अनुसन्धान-प्रश्न</Link><Link className="btn secondary" href="/hi/speaking">व्याख्यान के लिए आमन्त्रित करें</Link><Link className="btn secondary" href="/hi/sahyog">सहयोग करें</Link></div>
       </div>
     </section>
-    <main className="content languagePage devanagariPage">
+    <main className="content languagePage devanagariPage"><section className="panel upgradePanel"><p className="kicker">नयी व्याख्यानमाला</p><h2>संस्कृत और हिन्दी में तंत्रिकाविज्ञान</h2><p>स्ट्रोक, मस्तिष्क स्वास्थ्य और आधुनिक चिकित्सा का अध्ययन अपनी भाषाओं में।</p><Link className="btn primary" href="/hi/neurology-in-sanskrit">व्याख्यान देखें →</Link></section><section className="panel upgradePanel"><h2>अध्ययन के मार्ग</h2><div className="buttons"><Link className="btn secondary" href="/shastra-study">संस्कृत एवं शास्त्र</Link><Link className="btn secondary" href="/hi/neurology-in-sanskrit">चिकित्सा</Link><Link className="btn secondary" href="/hi/research">अनुसन्धान</Link><Link className="btn secondary" href="/videos">व्याख्यान</Link><Link className="btn secondary" href="/newsletter">समाचार-पत्र (अंग्रेज़ी)</Link></div></section>
       <section className="manifesto localizedManifesto">
         <p className="kicker">आइवी पण्डित की दृष्टि</p>
         <h2 className="sectionTitle">निर्णय से पहले परम्परा को समझें।<br/>स्वीकार से पहले वैज्ञानिक दावे का प्रमाण देखें।</h2>

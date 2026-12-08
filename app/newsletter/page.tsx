@@ -13,7 +13,7 @@ export default function NewsletterArchive(){
       <h1>Newsletter Archive</h1>
       <p>Periodic reflections across Sanskrit, Śāstra, Indian Knowledge Systems, neuroscience, medicine, public scholarship, and the questions connecting them.</p>
     </section>
-    <main className="content">
+    <main className="content"><section className="panel upgradePanel"><p className="kicker">Read • Learn • Return</p><h2>Receive The IvyPandit Letter</h2><p>New lectures, articles, selected papers and opportunities for scholarly dialogue. Email sign-up is hosted on Beehiiv.</p><div className="buttons"><a className="btn primary" href="https://ivypandit.beehiiv.com/" target="_blank" rel="noopener noreferrer">Subscribe to the newsletter →</a><Link className="btn secondary" href="/articles/ivypandit-letter-november-2026">Read the latest full issue</Link><a className="btn secondary" href="https://whatsapp.com/channel/0029Vb8Gcek8KMqcg1X7IS0g" target="_blank" rel="noopener noreferrer">Follow on WhatsApp</a></div></section>
       <section className="callout" style={{marginBottom:'32px'}}>
         <b>Editorial rhythm:</b> IvyPandit often studies texts sequentially, but it is not a rigid curriculum. The newsletter follows the work as it actually develops—through sustained reading, current lectures, research questions, and intellectual curiosity.
       </section>

@@ -1,3 +1,5 @@
+import SearchRecords from '../../components/SearchRecords';
+import CopyCitation from '../../components/CopyCitation';
 import Link from 'next/link';
 
 const publications = [
@@ -55,17 +57,7 @@ export default function Publications(){return <>
         </div>
       </section>
 
-    {publications.map((section)=><section className="panel" key={section.group} style={{marginBottom:'24px'}}>
-      <p className="kicker">{section.group}</p>
-      <div>
-        {section.items.map((paper)=><article key={paper.href} style={{padding:'16px 0',borderBottom:'1px solid #ead7b5'}}>
-          <p style={{margin:'0 0 5px',fontFamily:'Arial, sans-serif',fontWeight:700,color:'#8b3718'}}>{paper.journal} · {paper.year}{paper.role ? ` · ${paper.role}` : ''}</p>
-          <h2 style={{fontSize:'24px',margin:'0 0 8px'}}>{paper.title}</h2>
-          <a className="textLink" href={paper.href} target="_blank" rel="noopener noreferrer">DOI / full text →</a>
-        </article>)}
-      </div>
-    </section>)}
-
+<SearchRecords title="Search selected publications" entries={publications.flatMap(section=>section.items.map(paper=>({id:paper.href,group:section.group,search:[paper.title,paper.journal,paper.year,paper.role,section.group].join(' '),body:<article className="panel"><p className="kicker">{section.group}</p><p>{paper.journal} · {paper.year}{paper.role?' · '+paper.role:''}</p><h3>{paper.title}</h3><p><a className="textLink" href={paper.href} target="_blank" rel="noopener noreferrer">DOI / full text →</a></p><CopyCitation citation={paper.title+'. '+paper.journal+' ('+paper.year+'). '+paper.href}/><p>Selected publication record; full author list and authoritative citation are available via DOI.</p>{paper.role&&<p><b>Listed contribution:</b> {paper.role}</p>}</article>})))}/>
     <section className="twoCol">
       <div className="panel"><h2>Complete scientific record</h2><p>For the full publication list, citation counts, and current research output:</p><a className="btn primary" href="https://scholar.google.com/citations?user=1n2JUc8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></div>
       <div className="panel"><h2>Scientific narrative</h2><p>For the trajectory connecting reperfusion, imaging, outcomes, post-stroke epilepsy, biomarkers, cognition, and cultural neuroscience:</p><Link className="btn secondary" href="/research">Explore Scientific Work</Link></div>

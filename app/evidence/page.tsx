@@ -1,3 +1,4 @@
+import SearchRecords from '../../components/SearchRecords';
 import Link from 'next/link';
 
 const collections = [
@@ -130,20 +131,7 @@ export default function EvidenceLibrary(){
         <p className="kicker">Public pilot • reviewed September 2026</p>
         <h2 className="sectionTitle">Annotated evidence records</h2>
         <p className="lead">These original summaries emphasize what a paper can support, what it cannot support, and why it belongs in an IvyPandit inquiry.</p>
-        <div className="questionGrid">
-          {records.map((r,i)=><article className="questionCard" key={r.title}>
-            <div className="questionNumber">{String(i+1).padStart(2,'0')}</div>
-            <div className="questionTag">{r.theme}</div>
-            <h2>{r.title}</h2>
-            <p><b>Citation:</b> {r.citation}</p>
-            <p>{r.summary}</p>
-            <p><b>Study type:</b> {r.type}</p>
-            <p><b>Relationship to IKS topic:</b> {r.relation}</p>
-            <p><b>Evidence assessment:</b> {r.strength}</p>
-            <div className="questionAsk"><b>Important limitation</b><span>{r.limits}</span></div>
-            <p style={{marginTop:'14px'}}><a className="textLink" href={r.href} target="_blank" rel="noopener noreferrer">PubMed record →</a></p>
-          </article>)}
-        </div>
+<SearchRecords title="Find evidence by theme or study design" entries={records.map(r=>({id:r.title,group:r.theme,search:[r.title,r.citation,r.summary,r.type,r.theme,r.relation,r.strength,r.limits].join(' '),body:<article className="questionCard"><div className="questionTag">{r.theme}</div><h3>{r.title}</h3><p><b>Citation:</b> {r.citation}</p><p>{r.summary}</p><p><b>Study type:</b> {r.type}</p><p><b>Relationship to IKS topic:</b> {r.relation}</p><p><b>Evidence assessment:</b> {r.strength}</p><p><b>Review date:</b> September 2026 (pilot collection)</p><div className="questionAsk"><b>Important limitation</b><span>{r.limits}</span></div><p><a className="textLink" href={r.href} target="_blank" rel="noopener noreferrer">PubMed record →</a></p></article>}))}/>
       </section>
 
       <section className="collabBanner">

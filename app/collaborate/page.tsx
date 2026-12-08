@@ -1,3 +1,4 @@
+import InquiryForm from '../../components/InquiryForm';
 import Link from 'next/link';
 
 export default function Collaborate(){
@@ -61,6 +62,6 @@ export default function Collaborate(){
         </div>
         <div className="contactActions"><a className="btn primary" href="mailto:nishant.mishra@ivypandit.com?subject=IvyPandit%20Collaboration">Email IvyPandit</a><Link className="btn secondary" href="/questions">Browse open questions</Link></div>
       </section>
-    </main>
+    <section className="panel upgradePanel"><h2>IvyPandit Global Forum</h2><p>Proposed avenues for academic dialogue include visiting scholars, guest lectures, language and terminology working groups, student projects, methodology workshops and joint educational programmes. No advisory group or institutional partnership is claimed until participants have agreed.</p><Link href="/programmes">Explore research programmes</Link> · <Link href="/speaking">Invite a lecture</Link></section><InquiryForm kind="Collaboration"/></main>
   </>;
 }
