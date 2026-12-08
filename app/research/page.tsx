@@ -32,7 +32,7 @@ export default function Research(){
       <div><b>Precision Science</b><span>Biomarkers, genetics & data</span></div>
     </div>
 
-    <main className={`content ${styles.researchContent}`}>
+    <main className={`content ${styles.researchContent}`}> <section className="panel upgradePanel"><h2>Five research programmes</h2><p>Explore thematic research pathways, published work, proposed questions and opportunities for collaboration. Clinical publications remain distinct from hypotheses and pilots.</p><Link className="btn primary" href="/programmes">Explore research programmes →</Link></section>
 <section className="panel" style={{marginBottom:28,padding:24}}><p className="kicker">New lecture series • December 7, 2026 • Science &amp; Research</p><h2 className="sectionTitle" lang="sa">तन्त्रिकाविज्ञानम् — संस्कृत-हिन्दी-व्याख्यानमाला</h2><h3>Neurology in Sanskrit &amp; Hindi</h3><p>Explore modern clinical neurology in Sanskrit and Hindi. Begin with the introductory lecture.</p><a className="btn primary" href="/neurology-in-sanskrit">Explore the lecture series →</a> <a className="textLink" href="https://www.youtube.com/watch?v=o3bmPIIzE8c" target="_blank" rel="noopener noreferrer">Watch lecture 1 ▷</a></section>
       <section className="manifesto">
         <h2 className="sectionTitle">From acute brain injury to long-term recovery, prediction, and human cognition.</h2>
@@ -193,6 +193,6 @@ export default function Research(){
           <Link className="btn secondary" href="/collaborate">Collaborate</Link>
         </div>
       </section>
-    </main>
+    <section className="panel upgradePanel"><h2>Public medical education</h2><p>The multilingual neurology series translates modern clinical knowledge into accessible learning resources.</p><Link className="btn primary" href="/neurology-in-sanskrit">Neurology in Sanskrit and Hindi →</Link></section></main>
   </>;
 }
