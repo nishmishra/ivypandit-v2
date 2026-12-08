@@ -5,6 +5,7 @@ import { contentItems } from '../data/contentIndex';
 
 const allTypes = ['All', ...Array.from(new Set(contentItems.map(x => x.type))).sort()];
 const allTracks = ['All', ...Array.from(new Set(contentItems.map(x => x.track))).sort()];
+const allLevels = ['All', ...Array.from(new Set(contentItems.map(x => x.level))).sort()];
 const allLanguages = ['All', ...Array.from(new Set(contentItems.map(x => x.language))).sort()];
 
 export default function KnowledgeNavigator({initialQuery=''}:{initialQuery?:string}){
@@ -12,14 +13,15 @@ export default function KnowledgeNavigator({initialQuery=''}:{initialQuery?:stri
   const [type,setType]=useState('All');
   const [track,setTrack]=useState('All');
   const [language,setLanguage]=useState('All');
+  const [level,setLevel]=useState('All');
 
   const results=useMemo(()=>{
     const q=query.trim().toLowerCase();
     return contentItems.filter(item=>{
       const hay=[item.title,item.summary,item.type,item.track,item.language,item.level,...item.topics].join(' ').toLowerCase();
-      return (!q || hay.includes(q)) && (type==='All' || item.type===type) && (track==='All' || item.track===track) && (language==='All' || item.language===language);
+      return (!q || hay.includes(q)) && (type==='All' || item.type===type) && (track==='All' || item.track===track) && (language==='All' || item.language===language) && (level==='All' || item.level===level);
     });
-  },[query,type,track,language]);
+  },[query,type,track,language,level]);
 
   return <div>
     <section className="panel" style={{marginBottom:'24px'}}>
@@ -30,7 +32,7 @@ export default function KnowledgeNavigator({initialQuery=''}:{initialQuery?:stri
         <label>Pathway<select value={track} onChange={e=>setTrack(e.target.value)} style={{display:'block',width:'100%',marginTop:'6px',padding:'10px'}}>{allTracks.map(x=><option key={x}>{x}</option>)}</select></label>
         <label>Language<select value={language} onChange={e=>setLanguage(e.target.value)} style={{display:'block',width:'100%',marginTop:'6px',padding:'10px'}}>{allLanguages.map(x=><option key={x}>{x}</option>)}</select></label>
       </div>
-      <p style={{marginBottom:0,marginTop:'14px'}}><b>{results.length}</b> resources shown. Search looks across titles, summaries, topics, format, language, and pathway.</p>
+      <label>Difficulty<select value={level} onChange={e=>setLevel(e.target.value)} style={{display:'block',width:'100%',padding:'10px'}}>{allLevels.map(x=><option key={x}>{x}</option>)}</select></label><button type="button" className="btn secondary" onClick={()=>{setQuery('');setType('All');setTrack('All');setLanguage('All');setLevel('All')}}>Reset filters</button><p role="status" style={{marginBottom:0,marginTop:'14px'}}><b>{results.length}</b> resources shown. Search looks across titles, summaries, topics, format, language, and pathway.</p>
     </section>
 
     <div className="resourceGrid">
