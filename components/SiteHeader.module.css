@@ -33,3 +33,5 @@
 }
 
 .nav a[href="/shastra-study"]{color:#8b3b16;border-bottom-color:#a44c20}.nav a[href="/research"]{color:#124a70;border-bottom-color:#2c6c9c}
+
+.header{background:rgba(255,253,248,.98);border-bottom:1px solid #e1d5c1;padding:13px 4vw}.brand b{color:#142638}.brand small{color:#46515b}.nav{font-size:13px;text-transform:none;letter-spacing:0;gap:16px;color:#142638}.nav a[href="/research"]{color:inherit;border-bottom-color:transparent}.nav a[href="/newsletter"]{background:#e5bb6c;color:#142638;padding:9px 13px;border-radius:7px;border:1px solid #c49a50;font-weight:700}.nav .contactLink{background:transparent;color:#142638;border-color:#aeb5b9}.nav .contactLink:hover{background:#142638;color:#fff}.nav a:hover,.nav a:focus-visible{color:#81551c;border-bottom-color:#a8762c}.menuButton{border-color:#142638;color:#142638;background:#fffdf8}@media(max-width:1250px){.header{display:grid;grid-template-columns:1fr auto;padding:12px 18px}.menuButton{display:block}.nav{display:none;grid-column:1/-1;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 2px}.navOpen{display:flex}.nav a{padding:12px 6px;border-bottom:1px solid #e1d5c1}}
