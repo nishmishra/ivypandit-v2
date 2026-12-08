@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import AudienceNewsletter from '../../components/AudienceNewsletter';
 
 export const metadata: Metadata = {
   title: 'The IvyPandit Letter | Newsletter Archive',
@@ -10,10 +11,10 @@ export default function NewsletterArchive(){
   return <>
     <section className="pageHero">
       <div className="eyebrow">The IvyPandit Letter</div>
-      <h1>Newsletter Archive</h1>
+      <h1>Ideas worth returning to.</h1>
       <p>Periodic reflections across Sanskrit, Śāstra, Indian Knowledge Systems, neuroscience, medicine, public scholarship, and the questions connecting them.</p>
     </section>
-    <main className="content">
+    <main className="content"><AudienceNewsletter/><h2>Read previous issues</h2>
       <section className="callout" style={{marginBottom:'32px'}}>
         <b>Editorial rhythm:</b> IvyPandit often studies texts sequentially, but it is not a rigid curriculum. The newsletter follows the work as it actually develops—through sustained reading, current lectures, research questions, and intellectual curiosity.
       </section>

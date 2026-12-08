@@ -4,7 +4,7 @@ import { introductions, deviLessons } from '../data/learning';
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = 'https://www.ivypandit.com';
   const routes = [
-    '/start-here', '/devi-bhagavata', ...introductions.map(v=>`/learn/${v.slug}`), ...deviLessons.map(v=>`/devi-bhagavata/${v.slug}`),
+    '/daily', '/newsletter', '/neurology-in-sanskrit', '/articles/ivypandit-letter-october-2026', '/articles/ivypandit-letter-november-2026', '/start-here', '/devi-bhagavata', ...introductions.map(v=>`/learn/${v.slug}`), ...deviLessons.map(v=>`/devi-bhagavata/${v.slug}`),
     '/', '/brain-health', '/iks', '/shastra-study', '/research', '/sbkb', '/questions', '/videos', '/news', '/speaking', '/collaborate', '/about',
     '/repository', '/evidence', '/publications', '/articles', '/support', '/contact', '/disclaimer', '/editorial-policy', '/privacy', '/terms',
     '/gayatri', '/gita', '/garbhadhana', '/mahabharata', '/bhagavatam', '/principles', '/perspectives',
@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const highPriority = new Set(['/', '/research', '/iks', '/shastra-study', '/videos', '/speaking', '/questions', '/sbkb', '/evidence', '/research/consciousness/avadhana']);
   return routes.map((route) => ({
     url: `${base}${route}`,
-    changeFrequency: route === '/' || route === '/speaking' || route === '/videos' ? 'weekly' : 'monthly',
+    changeFrequency: route === '/daily' ? 'daily' : route === '/' || route === '/speaking' || route === '/videos' ? 'weekly' : 'monthly',
     priority: route === '/' ? 1 : highPriority.has(route) || route.startsWith('/speaking/') ? 0.9 : 0.7,
   }));
 }

@@ -1,3 +1,5 @@
+import LectureSearch from '../../components/LectureSearch';
+import AudienceNewsletter from '../../components/AudienceNewsletter';
 import LearningCollections from '../../components/LearningCollections';
 const featuredAcademic = [
   {
@@ -104,6 +106,15 @@ const traditionLinks = [
   ['Sanskrit Recitation & Cultural Learning','Sanskrit','Sanskrit recitation, verses, traditional learning, and cultural education.']
 ];
 
+const indexedTalks = [
+{id:'4b92-mWLjV4',title:'Stroke: causes, acute treatment and TIA',summary:'Sanskrit / Hindi public education about stroke and transient ischemic attack.',category:'Brain health & neurology',href:'/neurology-in-sanskrit'},
+{id:'o3bmPIIzE8c',title:'Introduction to neurology in Sanskrit and Hindi',summary:'Science beyond language barriers; introduction to the lecture series.',category:'Brain health & neurology',href:'/neurology-in-sanskrit'},
+{id:'XkEqWuym3dc',title:'Introducing IvyPandit',summary:'The platform mission and approach to learning.',category:'Start learning',href:'/learn/introducing-ivypandit'},
+...featuredAcademic.map(t=>({...t,category:'Interdisciplinary research'})),
+...featuredInquiry.map(t=>({...t,category:'Tradition meets science'})),
+...traditionHighlights.flatMap(t=>t.versions.map(v=>({id:v.id,start:v.start,title:t.title+' — '+v.label,summary:t.summary,category:'Sanskrit & traditional learning',href:'/learn/hindu-culture'}))),
+{id:'rPBlo-pRmKE',title:'Maṅgalācaraṇa: why begin with an auspicious invocation?',summary:'Nyāya and classical Sanskrit scholarly tradition; Hindi lecture.',category:'Sanskrit & traditional learning'}
+];
 export default function Videos(){return <>
   <style>{`
     @media print {
@@ -115,11 +126,11 @@ export default function Videos(){return <>
 
   <section className="pageHero inquiryHero" style={{padding:'54px 22px'}}>
     <div className="eyebrow">IvyPandit Learning</div>
-    <h1>Lectures: Religion, Science & Inquiry</h1>
+    <h1>Watch, learn & explore</h1>
     <p>Three clearly marked pathways: research and academic scholarship, interdisciplinary inquiry, and explicitly traditional Hindu learning.</p>
   </section>
 
-  <main className="content"><section className="panel" style={{marginBottom:28}}><p className="kicker">Watch • Read • Continue</p><h2>Choose a section or a guided learning pathway</h2><nav className="videoDomainLinks" aria-label="Video categories"><a className="religiousTab" href="#tradition">Religious Study ↓</a><a className="scientificTab" href="#academic">Science & Research ↓</a><a className="inquiryTab" href="#inquiry">Interdisciplinary Inquiry ↓</a></nav><p>Start with five introductory conversations, or join the current Devī Bhāgavata study. Full lectures and shorter discussions are clearly separated in the lesson guides.</p><div className="buttons"><a className="btn primary" href="/start-here">Start Here: 5 videos →</a><a className="btn secondary" href="/devi-bhagavata">Devī Bhāgavata: sequential study →</a></div></section><LearningCollections/>
+  <main className="content"><section className="panel" style={{marginBottom:28}}><p className="kicker">Watch • Read • Continue</p><h2>Choose a section or a guided learning pathway</h2><nav className="videoDomainLinks" aria-label="Video categories"><a className="religiousTab" href="#tradition">Religious Study ↓</a><a className="scientificTab" href="#academic">Science & Research ↓</a><a className="inquiryTab" href="#inquiry">Interdisciplinary Inquiry ↓</a></nav><p>Start with five introductory conversations, or join the current Devī Bhāgavata study. Full lectures and shorter discussions are clearly separated in the lesson guides.</p><div className="buttons"><a className="btn primary" href="/start-here">Start Here: 5 videos →</a><a className="btn secondary" href="/devi-bhagavata">Devī Bhāgavata: sequential study →</a></div></section><LectureSearch talks={indexedTalks}/><LearningCollections/>
     <section className="panel" style={{marginBottom:'34px',padding:'22px 26px'}}>
       <p className="kicker">Scholar & speaker</p>
       <h2 style={{marginBottom:'8px'}}>Nishant K. Mishra, MD, PhD</h2>
@@ -185,6 +196,7 @@ export default function Videos(){return <>
       <div className="buttons"><a className="btn secondary" href="https://www.youtube.com/@IvyPandit" target="_blank" rel="noopener noreferrer">YouTube @IvyPandit</a><a className="btn secondary" href="https://www.youtube.com/@IvyPandit/videos" target="_blank" rel="noopener noreferrer">All Videos</a></div>
     </section>
 
+    <AudienceNewsletter/>
     <section className="twoCol" style={{marginTop:'36px'}}>
       <div className="panel"><h2>Follow IvyPandit</h2><p><a className="textLink" href="https://www.linkedin.com/in/ivypandit/" target="_blank" rel="noopener noreferrer">LinkedIn →</a><br/><a className="textLink" href="https://x.com/IvyPandit" target="_blank" rel="noopener noreferrer">X / Twitter →</a><br/><a className="textLink" href="https://www.youtube.com/@IvyPandit" target="_blank" rel="noopener noreferrer">YouTube →</a></p></div>
       <div className="panel"><h2>Invite Dr. Nishant K. Mishra for a Lecture</h2><p>Selected IvyPandit themes can be developed into live or virtual lectures for universities, Sanskrit institutions, temples, professional organizations, conferences, and community audiences. Talks can be delivered in English, Hindi, or Sanskrit and adapted to the audience.</p><a className="textLink" href="/speaking">View speaking topics →</a></div>
