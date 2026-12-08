@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 
 const lectures = [
   { id: 'o3bmPIIzE8c', number: '01', title: 'Introduction to the lecture series', sanskrit: 'व्याख्यानमालायाः परिचयः', hindi: 'व्याख्यानमाला का परिचय', summary: 'An introduction to the initiative to make modern neurological knowledge accessible through Sanskrit and Hindi.' },
+  { id: '4b92-mWLjV4', number: '02', title: 'Stroke: causes, acute treatment and transient ischemic attack (TIA)', sanskrit: 'मस्तिष्काघातः — कारणानि, आपत्कालीनचिकित्सा, क्षणिकमस्तिष्करक्ताल्पता च', hindi: 'स्ट्रोक — कारण, आपातकालीन उपचार और टीआईए का महत्त्व', summary: 'An introductory public education lecture on what stroke is, why it occurs, available acute treatments, and the importance of urgent evaluation after a transient ischemic attack (TIA), even when symptoms resolve.' },
 ];
 
 export default function NeurologyInSanskrit() {
@@ -45,8 +46,8 @@ export default function NeurologyInSanskrit() {
       <section className="panel" style={{marginBottom:28}}>
         <p className="kicker">Planned topics • आगामी विषयाः</p>
         <h2>What we hope to cover</h2>
-        <ul><li>Brain and nervous system — मस्तिष्कम् एवं तन्त्रिकातन्त्रम्</li><li>Stroke — स्ट्रोक / मस्तिष्काघात</li><li>Epilepsy — अपस्मार</li><li>Headache and migraine — शिरोवेदना एवं अर्धावभेदक</li><li>Memory, cognition and dementia — स्मृतिः, संज्ञानम् एवं मनोभ्रंशः</li><li>Brain health and prevention — मस्तिष्कस्वास्थ्यम्</li></ul>
-        <p>Topics are planned, not yet published. Sanskrit medical terminology is used as an educational aid alongside modern clinical definitions.</p>
+        <ul><li>Brain and nervous system — मस्तिष्कम् एवं तन्त्रिकातन्त्रम्</li><li>Stroke — स्ट्रोक / मस्तिष्काघात (introduced in Lecture 02)</li><li>Epilepsy — अपस्मार</li><li>Headache and migraine — शिरोवेदना एवं अर्धावभेदक</li><li>Memory, cognition and dementia — स्मृतिः, संज्ञानम् एवं मनोभ्रंशः</li><li>Brain health and prevention — मस्तिष्कस्वास्थ्यम्</li></ul>
+        <p>Topics will be developed across the series; introductory stroke coverage is now included in Lecture 02. Sanskrit medical terminology is used as an educational aid alongside modern clinical definitions.</p>
       </section>
       <section className="panel">
         <h2>Educational note</h2>
