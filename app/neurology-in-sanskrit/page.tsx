@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Neurology in Sanskrit & Hindi | IvyPandit',
   description: 'Public education in modern clinical neurology through Sanskrit and Hindi, with English medical terminology.',
-  alternates: { canonical: 'https://www.ivypandit.com/neurology-in-sanskrit' },
+  alternates: { canonical: '/neurology-in-sanskrit', languages:{en:'/neurology-in-sanskrit',hi:'/hi/neurology-in-sanskrit',sa:'/sa/neurology-in-sanskrit','x-default':'/neurology-in-sanskrit'} },
 };
 
 const lectures = [
@@ -39,11 +39,11 @@ export default function NeurologyInSanskrit() {
           <p lang="hi">{lecture.hindi}</p>
           <h3>{lecture.title}</h3>
           <p>{lecture.summary}</p>
-          <div className="videoEmbed"><iframe loading="lazy" src={`https://www.youtube-nocookie.com/embed/${lecture.id}`} title={lecture.title} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div>
+          <p><Link className="btn secondary" href={lecture.number==='01'?'/neurology-in-sanskrit/introduction':'/neurology-in-sanskrit/stroke-introduction'}>Watch with trilingual notes and quiz →</Link></p>
           <p><a className="btn primary" href={`https://www.youtube.com/watch?v=${lecture.id}`} target="_blank" rel="noopener noreferrer">Watch on YouTube ▷</a></p>
         </article>)}
       </section>
-      <section className="panel" style={{marginBottom:28}}>
+      <section className="panel upgradePanel"><h2>Medical terminology</h2><p>Provisional Sanskrit–Hindi–English educational equivalents.</p><Link className="btn secondary" href="/neurology-in-sanskrit/glossary">Medical glossary →</Link></section><section className="panel" style={{marginBottom:28}}>
         <p className="kicker">Planned topics • आगामी विषयाः</p>
         <h2>What we hope to cover</h2>
         <ul><li>Brain and nervous system — मस्तिष्कम् एवं तन्त्रिकातन्त्रम्</li><li>Stroke — स्ट्रोक / मस्तिष्काघात (introduced in Lecture 02)</li><li>Epilepsy — अपस्मार</li><li>Headache and migraine — शिरोवेदना एवं अर्धावभेदक</li><li>Memory, cognition and dementia — स्मृतिः, संज्ञानम् एवं मनोभ्रंशः</li><li>Brain health and prevention — मस्तिष्कस्वास्थ्यम्</li></ul>

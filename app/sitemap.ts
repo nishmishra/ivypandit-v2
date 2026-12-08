@@ -4,6 +4,7 @@ import { introductions, deviLessons } from '../data/learning';
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = 'https://www.ivypandit.com';
   const routes = [
+ '/academy','/programmes','/programmes/avadhana','/programmes/language','/programmes/biomedical','/programmes/contemplative','/programmes/clinical','/neurology-in-sanskrit','/neurology-in-sanskrit/introduction','/neurology-in-sanskrit/stroke-introduction','/neurology-in-sanskrit/glossary','/hi/neurology-in-sanskrit','/sa/neurology-in-sanskrit','/newsletter','/articles/ivypandit-letter-october-2026','/articles/ivypandit-letter-november-2026','/explore','/journey','/topics','/youtube','/articles/gayatri-mantra-cognitive-function',
     '/start-here', '/devi-bhagavata', ...introductions.map(v=>`/learn/${v.slug}`), ...deviLessons.map(v=>`/devi-bhagavata/${v.slug}`),
     '/', '/brain-health', '/iks', '/shastra-study', '/research', '/sbkb', '/questions', '/videos', '/news', '/speaking', '/collaborate', '/about',
     '/repository', '/evidence', '/publications', '/articles', '/support', '/contact', '/disclaimer', '/editorial-policy', '/privacy', '/terms',
