@@ -1,4 +1,7 @@
+import LocalLearning from '../../components/LocalLearning';
 import Link from 'next/link';
+
+export const dynamic = 'force-dynamic';
 
 export default function Hindi(){
   return <>
@@ -9,10 +12,11 @@ export default function Hindi(){
         <h2>भारतीय ज्ञान-परम्परा और आधुनिक अनुसन्धान के बीच संवाद</h2>
         <p>संस्कृत, भारतीय ज्ञान प्रणालियों, विज्ञान, चिकित्सा और सार्वजनिक शिक्षा के लिए एक स्वतंत्र विद्वत् मंच — जहाँ परम्परा का सम्मान हो, प्रश्न पूछने की स्वतंत्रता हो और दावों के लिए प्रमाण अपेक्षित हो।</p>
         <div className="heroQuotes"><span className="quotePill"><b>परम्परा</b><span>समझें</span></span><span className="quotePill"><b>जिज्ञासा</b><span>प्रश्न करें</span></span><span className="quotePill"><b>अनुसन्धान</b><span>जाँचें</span></span></div>
-        <div className="buttons"><Link className="btn primary" href="/hi/prashna">अनुसन्धान-प्रश्न</Link><Link className="btn secondary" href="/hi/speaking">व्याख्यान के लिए आमन्त्रित करें</Link><Link className="btn secondary" href="/hi/sahyog">सहयोग करें</Link></div>
+        <div className="buttons"><a className="btn primary" href="#today">आज का शब्द</a><a className="btn secondary" href="#remembrance">पितृस्मृति</a><Link className="btn primary" href="/hi/prashna">अनुसन्धान-प्रश्न</Link><Link className="btn secondary" href="/hi/speaking">व्याख्यान के लिए आमन्त्रित करें</Link><Link className="btn secondary" href="/hi/sahyog">सहयोग करें</Link></div>
       </div>
     </section>
     <main className="content languagePage devanagariPage">
+      <LocalLearning lang="hi"/>
       <section className="manifesto localizedManifesto">
         <p className="kicker">आइवी पण्डित की दृष्टि</p>
         <h2 className="sectionTitle">निर्णय से पहले परम्परा को समझें।<br/>स्वीकार से पहले वैज्ञानिक दावे का प्रमाण देखें।</h2>

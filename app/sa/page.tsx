@@ -1,5 +1,8 @@
+import LocalLearning from '../../components/LocalLearning';
 import Link from 'next/link';
 import SanskritNav from './SanskritNav';
+
+export const dynamic = 'force-dynamic';
 
 export default function Sanskrit(){
   return <>
@@ -10,11 +13,12 @@ export default function Sanskrit(){
         <h2>शास्त्रविज्ञानयोः सम्मानपूर्णः अनुसन्धानसंवादः</h2>
         <p>संस्कृतवाङ्मयस्य भारतीयज्ञानपरम्पराणां आधुनिकविज्ञानस्य च गम्भीराध्ययनाय, प्रश्ननिर्माणाय, सहकाराय, लोकशिक्षणाय च स्वतन्त्रं विद्वत्-मञ्चम्।</p>
         <div className="heroQuotes"><span className="quotePill"><b>परम्परा</b><span>अवगच्छामः</span></span><span className="quotePill"><b>जिज्ञासा</b><span>पृच्छामः</span></span><span className="quotePill"><b>अनुसन्धानम्</b><span>परीक्षामहे</span></span></div>
-        <div className="buttons"><Link className="btn primary" href="/sa/prashna">अनुसन्धानप्रश्नाः</Link><Link className="btn secondary" href="/sa/speaking">व्याख्यानाय आमन्त्रणम्</Link><Link className="btn secondary" href="/sa/sahayoga">सहकारः</Link></div>
+        <div className="buttons"><a className="btn primary" href="#today">अद्यतनः शब्दः</a><a className="btn secondary" href="#remembrance">पितृस्मृतिः</a><Link className="btn primary" href="/sa/prashna">अनुसन्धानप्रश्नाः</Link><Link className="btn secondary" href="/sa/speaking">व्याख्यानाय आमन्त्रणम्</Link><Link className="btn secondary" href="/sa/sahayoga">सहकारः</Link></div>
       </div>
     </section>
     <main className="content languagePage devanagariPage sanskritPage">
       <SanskritNav/>
+      <LocalLearning lang="sa"/>
       <section className="manifesto localizedManifesto"><p className="kicker">आइवीपण्डितस्य दृष्टिः</p><h2 className="sectionTitle">निर्णयात् पूर्वं परम्परायाः अवबोधः।<br/>स्वीकारात् पूर्वं वैज्ञानिकदावस्य प्रमाणम्।</h2><p>अस्माकं प्रयोजनं न प्राचीनग्रन्थेषु आधुनिकविज्ञानस्य सर्वस्य पूर्वमेव सिद्धत्वं प्रदर्शयितुम्। प्रथमं मूलस्रोतः, भाष्यपरम्परा, ऐतिहासिकसन्दर्भः च ज्ञेयाः; ततः स्पष्टाः अनुसन्धानप्रश्नाः निर्मातव्याः; यत्र शक्यते तत्र आधुनिकपद्धत्या परीक्ष्यन्ताम्।</p></section>
       <section className="languagePrinciples"><div><b>परम्परासम्मानः</b><p>मूलग्रन्थान्, भाष्यानि, ऐतिहासिकसन्दर्भान्, जीवितपरम्पराश्च तेषां स्वकीयबौद्धिकपरिप्रेक्ष्ये अवगन्तुम्।</p></div><div><b>जिज्ञासापोषणम्</b><p>मनः, स्मृतिः, अवधानम्, भाषा, चेतना, स्वास्थ्यं, आचारः, मानवकल्याणं च विषयीकृत्य नूतनान् प्रश्नान् जनयितुम्।</p></div><div><b>अनुसन्धानकठोरता</b><p>मूलस्रोतः, व्याख्या, परिकल्पना, वैज्ञानिकप्रमाणम्, लोकव्याख्या च स्पष्टतया पृथक् स्थापयितुम्।</p></div></section>
 
