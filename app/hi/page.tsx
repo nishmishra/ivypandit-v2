@@ -1,3 +1,4 @@
+import portrait from '../portrait.module.css';
 import LocalLearning from '../../components/LocalLearning';
 import Link from 'next/link';
 
@@ -5,7 +6,7 @@ export const dynamic = 'force-dynamic';
 
 export default function Hindi(){
   return <>
-    <section className="pageHero localizedHero hindiHero">
+    <section className={"pageHero localizedHero hindiHero " + portrait.intro}>
       <div className="languageHeroInner">
         <div className="eyebrow">परम्परा • जिज्ञासा • विज्ञान</div>
         <h1>आइवी पण्डित</h1>
@@ -14,6 +15,7 @@ export default function Hindi(){
         <div className="heroQuotes"><span className="quotePill"><b>परम्परा</b><span>समझें</span></span><span className="quotePill"><b>जिज्ञासा</b><span>प्रश्न करें</span></span><span className="quotePill"><b>अनुसन्धान</b><span>जाँचें</span></span></div>
         <div className="buttons"><a className="btn primary" href="#today">आज का शब्द</a><a className="btn secondary" href="#remembrance">पितृस्मृति</a><Link className="btn primary" href="/hi/prashna">अनुसन्धान-प्रश्न</Link><Link className="btn secondary" href="/hi/speaking">व्याख्यान के लिए आमन्त्रित करें</Link><Link className="btn secondary" href="/hi/sahyog">सहयोग करें</Link></div>
       </div>
+      <img className={portrait.portrait} src="/images/ivypandit-golden-river.webp" alt="निशान्त कुमार मिश्र, नदी का घाट और मस्तिष्क की प्रकाशमय आकृति" width="1365" height="768"/>
     </section>
     <main className="content languagePage devanagariPage">
       <LocalLearning lang="hi"/>

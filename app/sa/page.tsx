@@ -1,3 +1,4 @@
+import portrait from '../portrait.module.css';
 import LocalLearning from '../../components/LocalLearning';
 import Link from 'next/link';
 import SanskritNav from './SanskritNav';
@@ -6,7 +7,7 @@ export const dynamic = 'force-dynamic';
 
 export default function Sanskrit(){
   return <>
-    <section className="pageHero localizedHero sanskritHero">
+    <section className={"pageHero localizedHero sanskritHero " + portrait.intro}>
       <div className="languageHeroInner">
         <div className="eyebrow">परम्परा • जिज्ञासा • विज्ञानम्</div>
         <h1>आइवीपण्डितः</h1>
@@ -15,6 +16,7 @@ export default function Sanskrit(){
         <div className="heroQuotes"><span className="quotePill"><b>परम्परा</b><span>अवगच्छामः</span></span><span className="quotePill"><b>जिज्ञासा</b><span>पृच्छामः</span></span><span className="quotePill"><b>अनुसन्धानम्</b><span>परीक्षामहे</span></span></div>
         <div className="buttons"><a className="btn primary" href="#today">अद्यतनः शब्दः</a><a className="btn secondary" href="#remembrance">पितृस्मृतिः</a><Link className="btn primary" href="/sa/prashna">अनुसन्धानप्रश्नाः</Link><Link className="btn secondary" href="/sa/speaking">व्याख्यानाय आमन्त्रणम्</Link><Link className="btn secondary" href="/sa/sahayoga">सहकारः</Link></div>
       </div>
+      <img className={portrait.portrait} src="/images/ivypandit-golden-river.webp" alt="निशान्तकुमारमिश्रः, नदीतीरं मस्तिष्कस्य प्रकाशमयं चित्रं च" width="1365" height="768"/>
     </section>
     <main className="content languagePage devanagariPage sanskritPage">
       <SanskritNav/>
