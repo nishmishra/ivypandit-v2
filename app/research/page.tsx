@@ -99,6 +99,13 @@ export default function Research(){
         </div>
       </section>
 
+      <section className="panel" style={{marginBottom:'28px'}} id="ian-post-stroke-epilepsy">
+        <p className="kicker">Indian Academy of Neurology • Epilepsy Subsection webinar • December 19, 2026</p>
+        <h2>Post-Stroke Epilepsy</h2>
+        <p>Why do some stroke survivors develop epilepsy? Dr. Nishant K. Mishra discusses how epilepsy develops after stroke and how research teams across India could collaborate on prevention trials.</p>
+        <a className="textLink" href="https://www.youtube.com/watch?v=zgcfsXGXEZA" target="_blank" rel="noopener noreferrer">Watch the IAN webinar on YouTube →</a>
+      </section>
+
       <section className="panel" style={{marginBottom:'28px'}} id="post-stroke-epilepsy-media">
         <p className="kicker">External expert commentary • Neurology Advisor • AES 2025</p>
         <h2>Video: Post-Stroke Epilepsy — AES 2025 Expert Insights</h2>
