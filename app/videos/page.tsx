@@ -108,7 +108,7 @@ const traditionLinks = [
 
 const indexedTalks = [
 {id:'nfW3JVCpf-4',title:'नाथ गीता | Nath Geeta from Lahore',summary:'1928 Bhagavad Gita in Hindi doha and chaupai · बचपन की मेरी गीता',category:'Remembrance',href:'#nath-geeta'},
-{id:'nNKmduvx6YM',title:'पिताजी, फिर कभी काशी चलेंगे? | Remembering My Father',summary:'स्मृतिसरिता · पितृस्मृतिः · Sanskrit poetry about Kashi, family and ancestors.',category:'Remembrance',href:'#smritisarita'},
+{id:'nNKmduvx6YM',title:'पिताजी, फिर कभी काशी चलेंगे? | Remembering My Father',summary:'Smritisarita · स्मृतिसरिता · पितृस्मृतिः · Sanskrit poetry about Kashi, family and ancestors.',category:'Remembrance',href:'#smritisarita'},
 {id:'4b92-mWLjV4',title:'Stroke: causes, acute treatment and TIA',summary:'Sanskrit / Hindi public education about stroke and transient ischemic attack.',category:'Brain health & neurology',href:'/neurology-in-sanskrit'},
 {id:'o3bmPIIzE8c',title:'Introduction to neurology in Sanskrit and Hindi',summary:'Science beyond language barriers; introduction to the lecture series.',category:'Brain health & neurology',href:'/neurology-in-sanskrit'},
 {id:'XkEqWuym3dc',title:'Introducing IvyPandit',summary:'The platform mission and approach to learning.',category:'Start learning',href:'/learn/introducing-ivypandit'},
@@ -144,7 +144,7 @@ export default function Videos(){return <>
       <h2 id="nath-heading"><span lang="hi">नाथ गीता | बचपन की मेरी गीता</span> · Nath Geeta from Lahore</h2>
       <div className="twoCol">
         <a className="linkedCard" href="https://www.youtube.com/watch?v=nfW3JVCpf-4&amp;list=PLBPU3WprzNgQ" target="_blank" rel="noopener noreferrer">
-          <img src="https://i.ytimg.com/vi/nfW3JVCpf-4/hqdefault.jpg" alt="Nath Geeta opening reading" loading="lazy" style={{width:'100%',aspectRatio:'16/9',objectFit:'cover',borderRadius:12}} />
+          <img src="/images/nath-geeta-1928.jpg" alt="Front cover of my grandfather’s Nath Geeta, Lahore, 1928" loading="lazy" style={{display:'block',width:'100%',height:340,objectFit:'contain',borderRadius:12,marginBottom:12}} />
           <span className="textLink">Begin with the introduction and chapters 1–2 →</span>
         </a>
         <div>
