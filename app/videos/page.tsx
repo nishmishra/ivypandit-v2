@@ -107,6 +107,7 @@ const traditionLinks = [
 ];
 
 const indexedTalks = [
+{id:'nfW3JVCpf-4',title:'नाथ गीता | Nath Geeta from Lahore',summary:'1928 Bhagavad Gita in Hindi doha and chaupai · बचपन की मेरी गीता',category:'Remembrance',href:'#nath-geeta'},
 {id:'nNKmduvx6YM',title:'पिताजी, फिर कभी काशी चलेंगे? | Remembering My Father',summary:'स्मृतिसरिता · पितृस्मृतिः · Sanskrit poetry about Kashi, family and ancestors.',category:'Remembrance',href:'#smritisarita'},
 {id:'4b92-mWLjV4',title:'Stroke: causes, acute treatment and TIA',summary:'Sanskrit / Hindi public education about stroke and transient ischemic attack.',category:'Brain health & neurology',href:'/neurology-in-sanskrit'},
 {id:'o3bmPIIzE8c',title:'Introduction to neurology in Sanskrit and Hindi',summary:'Science beyond language barriers; introduction to the lecture series.',category:'Brain health & neurology',href:'/neurology-in-sanskrit'},
@@ -131,13 +132,28 @@ export default function Videos(){return <>
     <p>Three clearly marked pathways: research and academic scholarship, interdisciplinary inquiry, and explicitly traditional Hindu learning.</p>
   </section>
 
-  <main className="content"><section className="panel" style={{marginBottom:28}}><p className="kicker">Watch • Read • Continue</p><h2>Choose a section or a guided learning pathway</h2><nav className="videoDomainLinks" aria-label="Video categories"><a className="religiousTab" href="#tradition">Religious Study ↓</a><a className="scientificTab" href="#academic">Science & Research ↓</a><a className="inquiryTab" href="#inquiry">Interdisciplinary Inquiry ↓</a><a className="religiousTab" href="#smritisarita">Remembrance ↓</a></nav><p>Start with five introductory conversations, or join the current Devī Bhāgavata study. Full lectures and shorter discussions are clearly separated in the lesson guides.</p><div className="buttons"><a className="btn primary" href="/start-here">Start Here: 5 videos →</a><a className="btn secondary" href="/devi-bhagavata">Devī Bhāgavata: sequential study →</a></div></section><LectureSearch talks={indexedTalks}/><LearningCollections/>
+  <main className="content"><section className="panel" style={{marginBottom:28}}><p className="kicker">Watch • Read • Continue</p><h2>Choose a section or a guided learning pathway</h2><nav className="videoDomainLinks" aria-label="Video categories"><a className="religiousTab" href="#tradition">Religious Study ↓</a><a className="scientificTab" href="#academic">Science & Research ↓</a><a className="inquiryTab" href="#inquiry">Interdisciplinary Inquiry ↓</a><a className="religiousTab" href="#smritisarita">Remembrance ↓</a><a className="religiousTab" href="#nath-geeta">Nath Geeta ↓</a></nav><p>Start with five introductory conversations, or join the current Devī Bhāgavata study. Full lectures and shorter discussions are clearly separated in the lesson guides.</p><div className="buttons"><a className="btn primary" href="/start-here">Start Here: 5 videos →</a><a className="btn secondary" href="/devi-bhagavata">Devī Bhāgavata: sequential study →</a></div></section><LectureSearch talks={indexedTalks}/><LearningCollections/>
     <section className="panel" style={{marginBottom:'34px',padding:'22px 26px'}}>
       <p className="kicker">Scholar & speaker</p>
       <h2 style={{marginBottom:'8px'}}>Nishant K. Mishra, MD, PhD</h2>
       <p style={{margin:'0'}}>Physician-scientist • Neurologist • Neuroscience researcher • Student of Sanskrit and Indian Knowledge Systems</p>
     </section>
 
+    <section id="nath-geeta" className="panel" style={{marginBottom:40,scrollMarginTop:110}} aria-labelledby="nath-heading">
+      <p className="kicker">Family collection · Lahore, 1928</p>
+      <h2 id="nath-heading"><span lang="hi">नाथ गीता | बचपन की मेरी गीता</span> · Nath Geeta from Lahore</h2>
+      <div className="twoCol">
+        <a className="linkedCard" href="https://www.youtube.com/watch?v=nfW3JVCpf-4&amp;list=PLBPU3WprzNgQ" target="_blank" rel="noopener noreferrer">
+          <img src="https://i.ytimg.com/vi/nfW3JVCpf-4/hqdefault.jpg" alt="Nath Geeta opening reading" loading="lazy" style={{width:'100%',aspectRatio:'16/9',objectFit:'cover',borderRadius:12}} />
+          <span className="textLink">Begin with the introduction and chapters 1–2 →</span>
+        </a>
+        <div>
+          <p lang="hi">लाहौर में १९२८ में छपी यह नाथ गीता मेरे दादाजी की थी। बचपन में मैंने इसी पुस्तक में श्रीकृष्ण और अर्जुन का संवाद दोहों और चौपाइयों में पढ़ा था। आज जब उसी प्रति से फिर पाठ करता हूँ, तो उन पंक्तियों की लय मुझे अपने बचपन में लौटा ले जाती है।</p>
+          <p>My grandfather’s copy of the Nath Geeta was printed in Lahore in 1928. As a child, I read the dialogue between Krishna and Arjuna in the Hindi verse forms called <em>doha</em> and <em>chaupai</em>. Reading aloud from those same pages today, I hear the rhythms of my childhood.</p>
+          <a className="btn primary" href="https://www.youtube.com/playlist?list=PLBPU3WprzNgQ" target="_blank" rel="noopener noreferrer">Watch the full Nath Geeta playlist →</a>
+        </div>
+      </div>
+    </section>
     <section id="smritisarita" className="panel" style={{marginBottom:40,scrollMarginTop:110}} aria-labelledby="memory-heading">
       <p className="kicker">Remembrance · Sanskrit poetry</p>
       <h2 id="memory-heading"><span lang="sa">स्मृतिसरिता</span> | Remembering My Father and Ancestors</h2>
