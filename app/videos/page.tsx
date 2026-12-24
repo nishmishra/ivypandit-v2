@@ -107,6 +107,7 @@ const traditionLinks = [
 ];
 
 const indexedTalks = [
+{id:'nNKmduvx6YM',title:'पिताजी, फिर कभी काशी चलेंगे? | Remembering My Father',summary:'स्मृतिसरिता · पितृस्मृतिः · Sanskrit poetry about Kashi, family and ancestors.',category:'Remembrance',href:'#smritisarita'},
 {id:'4b92-mWLjV4',title:'Stroke: causes, acute treatment and TIA',summary:'Sanskrit / Hindi public education about stroke and transient ischemic attack.',category:'Brain health & neurology',href:'/neurology-in-sanskrit'},
 {id:'o3bmPIIzE8c',title:'Introduction to neurology in Sanskrit and Hindi',summary:'Science beyond language barriers; introduction to the lecture series.',category:'Brain health & neurology',href:'/neurology-in-sanskrit'},
 {id:'XkEqWuym3dc',title:'Introducing IvyPandit',summary:'The platform mission and approach to learning.',category:'Start learning',href:'/learn/introducing-ivypandit'},
@@ -130,13 +131,30 @@ export default function Videos(){return <>
     <p>Three clearly marked pathways: research and academic scholarship, interdisciplinary inquiry, and explicitly traditional Hindu learning.</p>
   </section>
 
-  <main className="content"><section className="panel" style={{marginBottom:28}}><p className="kicker">Watch • Read • Continue</p><h2>Choose a section or a guided learning pathway</h2><nav className="videoDomainLinks" aria-label="Video categories"><a className="religiousTab" href="#tradition">Religious Study ↓</a><a className="scientificTab" href="#academic">Science & Research ↓</a><a className="inquiryTab" href="#inquiry">Interdisciplinary Inquiry ↓</a></nav><p>Start with five introductory conversations, or join the current Devī Bhāgavata study. Full lectures and shorter discussions are clearly separated in the lesson guides.</p><div className="buttons"><a className="btn primary" href="/start-here">Start Here: 5 videos →</a><a className="btn secondary" href="/devi-bhagavata">Devī Bhāgavata: sequential study →</a></div></section><LectureSearch talks={indexedTalks}/><LearningCollections/>
+  <main className="content"><section className="panel" style={{marginBottom:28}}><p className="kicker">Watch • Read • Continue</p><h2>Choose a section or a guided learning pathway</h2><nav className="videoDomainLinks" aria-label="Video categories"><a className="religiousTab" href="#tradition">Religious Study ↓</a><a className="scientificTab" href="#academic">Science & Research ↓</a><a className="inquiryTab" href="#inquiry">Interdisciplinary Inquiry ↓</a><a className="religiousTab" href="#smritisarita">Remembrance ↓</a></nav><p>Start with five introductory conversations, or join the current Devī Bhāgavata study. Full lectures and shorter discussions are clearly separated in the lesson guides.</p><div className="buttons"><a className="btn primary" href="/start-here">Start Here: 5 videos →</a><a className="btn secondary" href="/devi-bhagavata">Devī Bhāgavata: sequential study →</a></div></section><LectureSearch talks={indexedTalks}/><LearningCollections/>
     <section className="panel" style={{marginBottom:'34px',padding:'22px 26px'}}>
       <p className="kicker">Scholar & speaker</p>
       <h2 style={{marginBottom:'8px'}}>Nishant K. Mishra, MD, PhD</h2>
       <p style={{margin:'0'}}>Physician-scientist • Neurologist • Neuroscience researcher • Student of Sanskrit and Indian Knowledge Systems</p>
     </section>
 
+    <section id="smritisarita" className="panel" style={{marginBottom:40,scrollMarginTop:110}} aria-labelledby="memory-heading">
+      <p className="kicker">Remembrance · Sanskrit poetry</p>
+      <h2 id="memory-heading"><span lang="sa">स्मृतिसरिता</span> | Remembering My Father and Ancestors</h2>
+      <div className="twoCol">
+        <a href="https://www.youtube.com/watch?v=nNKmduvx6YM" className="linkedCard" target="_blank" rel="noopener noreferrer">
+          <img src="https://i.ytimg.com/vi/nNKmduvx6YM/hqdefault.jpg" alt="" loading="lazy" style={{width:'100%',aspectRatio:'16/9',objectFit:'cover',borderRadius:12}} />
+          <h3 lang="hi">पिताजी, फिर कभी काशी चलेंगे?</h3>
+          <span className="textLink">Watch the birthday tribute →</span>
+        </a>
+        <div>
+          <h3>“Papa, will we go to Kashi again?”</h3>
+          <p>In this Sanskrit poem for my father’s birthday, I return to a journey we made together to Kashi. I remember his daily prayers and the lessons he passed on from his own father.</p>
+          <p lang="hi">पिताजी की स्मृतियों से आरम्भ होकर यह काव्ययात्रा उन पुरखों तक पहुँचती है जिनके नाम भी अब हमें याद नहीं।</p>
+          <a className="btn primary" href="https://www.youtube.com/playlist?list=PLbVGDWt8rSLE" target="_blank" rel="noopener noreferrer">Explore the Remembrance playlist →</a>
+        </div>
+      </div>
+    </section>
     <section className="featuredTalks" style={{marginTop:'0',marginBottom:'52px'}}>
       <div className="sectionHeaderRow"><div><p className="kicker">Start here • Platform launch</p><h2 className="sectionTitle">Introducing IvyPandit</h2></div><a className="textLink" href="https://www.youtube.com/watch?v=XkEqWuym3dc" target="_blank" rel="noopener noreferrer">Watch on YouTube →</a></div>
       <div className="talkGrid">
